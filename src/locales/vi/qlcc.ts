@@ -1,0 +1,35 @@
+export default {
+    title: "Quản lý chấm công",
+    add: "Thêm chấm công",
+    filter: {
+        search: "Tìm kiếm theo tên",
+        status: "Trạng thái",
+        present: "Có mặt",
+        absent: "Vắng mặt",
+        late: "Đi muộn",
+    },
+    table: {
+        employeeId: "Mã nhân viên",
+        employeeName: "Tên nhân viên",
+        date: "Ngày",
+        checkIn: "Giờ vào",
+        checkOut: "Giờ ra",
+        status: "Trạng thái",
+        action: "Hành động",
+    },
+    form: {
+        createTitle: "Thêm chấm công",
+        updateTitle: "Cập nhật chấm công",
+        employeeId: "Mã nhân viên",
+        employeeName: "Tên nhân viên",
+        date: "Ngày",
+        checkIn: "Giờ vào",
+        checkOut: "Giờ ra",
+        status: "Trạng thái",
+        note: "Ghi chú",
+        present: "Có mặt",
+        absent: "Vắng mặt",
+        late: "Đi muộn",
+        leave: "Nghỉ phép",
+    }
+};

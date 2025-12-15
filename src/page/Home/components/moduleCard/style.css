@@ -1,0 +1,145 @@
+:root {
+    --mc-card-bg: #ffffff;
+    --mc-radius: 16px;
+    --mc-shadow: 0 8px 20px rgba(20, 30, 60, 0.08);
+    --mc-text: #0f2130;
+    --mc-desc: #7f8b98;
+    --mc-ease: cubic-bezier(.22, .9, .34, 1);
+    --mc-icon-size: 84px;
+}
+
+.module-card {
+    width: 220px;
+    background: var(--mc-card-bg);
+    border-radius: var(--mc-radius);
+    padding: 20px 16px;
+    box-shadow: var(--mc-shadow);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    cursor: pointer;
+    transition: transform 220ms var(--mc-ease), box-shadow 220ms var(--mc-ease);
+    user-select: none;
+}
+
+.module-card:focus,
+.module-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 18px 38px rgba(20, 30, 60, 0.12);
+    outline: none;
+}
+
+/* Icon container: now supports background-image when .module-card__icon--bg is present */
+.module-card__icon {
+    width: var(--mc-icon-size);
+    height: var(--mc-icon-size);
+    border-radius: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 4px;
+    background: linear-gradient(180deg, #6f86ff 0%, #7b4bd6 100%);
+    /* default gradient */
+    box-shadow: 0 8px 20px rgba(62, 36, 106, 0.22);
+    transition: transform 300ms var(--mc-ease);
+    transform-origin: center;
+    position: relative;
+    overflow: hidden;
+}
+
+/* When moduleIcon provided, use the image as background */
+.module-card__icon--bg {
+    background-color: transparent;
+    /* remove gradient fallback if you prefer */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    /* subtle overlay to keep white inner icon readable if needed */
+}
+
+/* slight pop on hover */
+.module-card:hover .module-card__icon,
+.module-card:focus .module-card__icon {
+    transform: translateY(-6%) scale(1.04);
+}
+
+/* remove inline image rules (we're using background now) */
+/* keep svg fallback styles for when no background image */
+.module-card__icon-svg {
+    width: 48%;
+    height: 48%;
+    stroke: white;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    stroke-width: 1.6;
+}
+
+/* Optional: add a small inner blurred shadow square to mimic the floating inner icon effect
+   If your background image already contains the icon art, you can remove this block.
+*/
+.module-card__icon::after {
+    content: "";
+    position: absolute;
+    width: 40%;
+    height: 40%;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    border-radius: 8px;
+    box-shadow: 0 8px 20px rgba(20, 30, 60, 0.12);
+    pointer-events: none;
+    opacity: 0;
+    /* default hidden: enable if you want the inset shadow */
+}
+
+/* Body text */
+.module-card__title {
+    font-size: 1.125rem;
+    font-weight: 700;
+    color: var(--mc-text);
+    line-height: 1.2;
+    margin-bottom: 6px;
+}
+
+.module-card__desc {
+    font-size: 0.95rem;
+    color: var(--mc-desc);
+    font-weight: 500;
+    line-height: 1.3;
+}
+
+.module-card[role="group"] {
+    cursor: default;
+}
+
+.module-card:focus {
+    box-shadow: 0 6px 20px rgba(11, 124, 255, 0.12), 0 0 0 4px rgba(11, 124, 255, 0.06);
+    transform: translateY(-6px);
+}
+
+@media (max-width: 420px) {
+    .module-card {
+        width: 220px;
+        padding: 20px 14px;
+    }
+
+    :root {
+        --mc-icon-size: 68px;
+    }
+}
+
+.module-card__body {
+    margin-bottom: 12px;
+}
+
+.module-card__body .module-card__title {
+    margin-bottom: 8px;
+    font-weight: 500;
+    font-size: 0.9rem;
+}
+
+.module-card__body .module-card__desc {
+    font-weight: 500;
+    font-size: 0.8rem;
+}

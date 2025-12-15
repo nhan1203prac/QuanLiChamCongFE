@@ -1,0 +1,64 @@
+:root {
+    --cnb-size: 40px;
+    --cnb-icon-color: #3f4b58;
+    --cnb-bg: transparent;
+    --cnb-radius: 8px;
+
+    --cnb-dot-bg: #2f9bff;
+    --cnb-dot-size: 8px;
+    --cnb-dot-border: 2px;
+    --cnb-dot-z: 30;
+}
+
+/* button base */
+.cnb-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: var(--cnb-size);
+    height: var(--cnb-size);
+    padding: 6px;
+    border-radius: var(--cnb-radius);
+    background: var(--cnb-bg);
+    border: 0;
+    color: var(--cnb-icon-color);
+    cursor: pointer;
+    position: relative;
+}
+
+.cnb-btn:hover,
+.cnb-btn:focus {
+    background: rgba(2, 124, 255, 0.04);
+    outline: none;
+    box-shadow: 0 6px 18px rgba(2, 124, 255, 0.136);
+}
+
+.cnb-bell-img{
+    display: block;
+    width: 18px;
+    height: 18px;
+    object-fit: contain;
+    color: inherit;
+}
+
+.cnb-dot {
+    position: absolute;
+    top: 5px;
+    right: 5px;
+    width: var(--cnb-dot-size);
+    height: var(--cnb-dot-size);
+    border-radius: 50%;
+    background: var(--cnb-dot-bg);
+    border: var(--cnb-dot-border) solid #fff;
+    box-shadow: 0 2px 6px rgba(47, 155, 255, 0.25);
+    z-index: var(--cnb-dot-z);
+    pointer-events: none;
+    transform: translateZ(0);
+}
+
+@media (max-width: 420px) {
+    :root {
+        --cnb-size: 36px;
+        --cnb-dot-size: 9px;
+    }
+}

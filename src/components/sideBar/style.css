@@ -1,0 +1,311 @@
+:root {
+    --sb-width: 260px;
+    --sb-width-collapsed: 70px;
+    --sb-bg: transparent;
+    --sb-padding: 20px;
+    --sb-radius: 0px;
+    --sb-item-gap: 8px;
+    --sb-active-bg: rgba(255, 255, 255, 0.2);
+    --sb-active-border: rgba(255, 255, 255, 0.4);
+    --sb-text: #ffffff;
+    --sb-muted: rgba(255, 255, 255, 0.7);
+    --sb-icon-color: #ffffff;
+    --sidebar-border: transparent;
+}
+
+/* container */
+.sidebar {
+    width: var(--sb-width);
+    background: var(--sb-bg);
+    padding: var(--sb-padding);
+    box-sizing: border-box;
+    height: 100vh;
+    border-right: 1px solid var(--sidebar-border);
+    border-radius: var(--sb-radius);
+    box-shadow: 4px 0 24px rgba(0, 0, 0, 0.05);
+    margin-right: 0px;
+    overflow-x: hidden;
+    overflow-y: auto;
+    transition: width 0.3s ease, padding 0.3s ease;
+    position: relative;
+}
+
+/* Toggle Button */
+.sidebar-toggle {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    width: 36px;
+    height: 36px;
+    border-radius: 8px;
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    color: #ffffff;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s ease;
+    z-index: 10;
+}
+
+.sidebar-toggle:hover {
+    background: rgba(255, 255, 255, 0.2);
+}
+
+.sidebar-toggle svg {
+    font-size: 20px;
+    color: #ffffff !important;
+}
+
+/* Collapsed State */
+.sidebar--collapsed {
+    width: var(--sb-width-collapsed) !important;
+    padding: 20px 0;
+}
+
+.sidebar--collapsed .sidebar-toggle {
+    left: 50%;
+    right: auto;
+    transform: translateX(-50%);
+}
+
+.sidebar--collapsed .sidebar-toggle:hover {
+    transform: translateX(-50%);
+}
+
+.sidebar--collapsed .sb-label {
+    display: none;
+}
+
+.sidebar--collapsed .sb-right {
+    display: none;
+}
+
+.sidebar--collapsed .sb-item {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.sidebar--collapsed .sb-button {
+    justify-content: center;
+    padding: 10px;
+    width: 48px;
+    margin: 0 auto;
+}
+
+.sidebar--collapsed .sb-button.is-active {
+    width: 48px;
+}
+
+.sidebar--collapsed .sb-left {
+    gap: 0;
+    justify-content: center;
+    width: 100%;
+}
+
+.sidebar--collapsed .sb-icon {
+    margin: 0 auto;
+}
+
+.sidebar--collapsed .sb-subwrap {
+    display: none;
+}
+
+/* Custom scrollbar for sidebar */
+.sidebar::-webkit-scrollbar {
+    width: 6px;
+}
+
+.sidebar::-webkit-scrollbar-track {
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 10px;
+}
+
+.sidebar::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.3);
+    border-radius: 10px;
+    transition: background 0.2s ease;
+}
+
+.sidebar::-webkit-scrollbar-thumb:hover {
+    background: rgba(255, 255, 255, 0.5);
+}
+
+/* For Firefox */
+.sidebar {
+    scrollbar-width: thin;
+    scrollbar-color: rgba(255, 255, 255, 0.3) rgba(255, 255, 255, 0.05);
+}
+
+.sb-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    margin-top: 60px;
+}
+
+.sb-item {
+    margin-bottom: var(--sb-item-gap);
+    width: 100%;
+}
+
+.sb-button {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    width: 90%;
+    padding: 8px 10px;
+    border-radius: 10px;
+    background: transparent;
+    border: 1px solid transparent;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    color: var(--sb-text);
+    font-size: 12px;
+}
+
+.sb-left {
+    display: inline-flex;
+    align-items: center;
+    gap: 16px;
+    transition: gap 0.3s ease, width 0.3s ease;
+}
+
+.sb-icon {
+    width: 18px;
+    height: 18px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--sb-icon-color);
+    flex: 0 0 auto;
+    transition: margin 0.3s ease;
+}
+
+.sb-icon svg {
+    width: 18px;
+    height: 18px;
+    color: var(--sb-icon-color);
+}
+
+.sb-icon-img {
+    width: 18px;
+    height: 18px;
+    object-fit: contain;
+    display: block;
+}
+
+.sb-icon-svg {
+    width: 18px;
+    height: 18px;
+    color: var(--sb-icon-color);
+    display: block;
+}
+
+.sb-label {
+    display: inline-block;
+    color: var(--sb-text);
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.sb-right {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.sb-caret {
+    transform: rotate(0deg);
+    transition: transform 180ms ease;
+    color: var(--sb-muted);
+}
+
+.sb-caret.is-open {
+    transform: rotate(90deg);
+}
+
+.sb-button:hover {
+    background: rgba(255, 255, 255, 0.1);
+    transform: translateY(-2px);
+}
+
+.sb-button.is-active {
+    background: var(--sb-active-bg);
+    border: 1px solid var(--sb-active-border);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    color: #ffffff;
+    font-weight: 700;
+    backdrop-filter: blur(4px);
+}
+
+/* Keep all icons white, even when active */
+.sb-icon,
+.sb-icon svg,
+.sb-icon-svg,
+.sb-icon-img,
+.sb-label {
+    color: #ffffff !important;
+}
+
+.sb-subwrap {
+    margin-top: 8px;
+    margin-left: 8px;
+}
+
+.sb-list--level-1 .sb-button {
+    padding-left: 40px;
+    border-radius: 8px;
+    font-weight: 600;
+    width: 75%;
+}
+
+.sb-list--level-2 .sb-button {
+    padding-left: 56px;
+    font-size: 14px;
+    width: 65%;
+}
+
+.sb-button:focus {
+    outline: none;
+    box-shadow: 0 6px 18px rgba(111, 107, 225, 0.08);
+}
+
+/* Old compact class for backward compatibility */
+.sidebar--compact {
+    width: 72px;
+}
+
+.sidebar--compact .sb-label {
+    display: none;
+}
+
+.sidebar--compact .sb-right {
+    display: none;
+}
+
+@media (max-width: 520px) {
+    .sidebar {
+        width: 100%;
+        display: block;
+    }
+
+    .sb-list--level-0 {
+        display: flex;
+        gap: 8px;
+        overflow-x: auto;
+    }
+
+    .sb-item {
+        margin-bottom: 0;
+    }
+
+    .sidebar-toggle {
+        display: none;
+    }
+}
+
+*/

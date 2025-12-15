@@ -1,0 +1,30 @@
+
+.head-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+
+.filter-box {
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    padding: 16px 20px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.filter-box > div:first-child {
+    flex: 1;
+    min-width: 300px;
+    font-size: 12px;
+}
+
+.filter-box .flex {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    font-size: 12px;
+}

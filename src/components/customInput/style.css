@@ -1,0 +1,29 @@
+.custom-input {
+    border-radius: 8px !important;
+    border: 1px solid #e5e5e5 !important;
+    height: 48px;
+    padding: 0 14px !important;
+    display: flex;
+    align-items: center;
+    font-size: 16px;
+}
+
+.custom-input .ant-input-prefix {
+    margin-right: 8px;
+    color: #bfbfbf6a;
+    display: flex;
+    align-items: center;
+}
+
+.custom-input input {
+    font-size: 16px;
+    padding-left: 4px !important;
+}
+
+.custom-input:hover {
+    border-color: #d9d9d9 !important;
+}
+
+.custom-input .ant-input:focus {
+    box-shadow: none !important;
+}

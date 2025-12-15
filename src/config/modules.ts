@@ -1,0 +1,85 @@
+import { AppModule } from "../types/module";
+import {
+  DashboardOutlined,
+  TeamOutlined,
+  ApartmentOutlined,
+  SafetyOutlined,
+  ProjectOutlined,
+  FieldTimeOutlined,
+  DollarOutlined,
+  DatabaseOutlined,
+  BarChartOutlined,
+  SettingOutlined
+} from "@ant-design/icons";
+export const MAIN_MODULES: AppModule[] = [
+  {
+    key: "dashboard",
+    name: "Dashboard",
+    description: "Overview & Analytics",
+    path: "/dashboard",
+    icon: DashboardOutlined,
+  },
+  {
+    key: "userManagement",
+    name: "User Management",
+    description: "Employees & Accounts",
+    path: "/users",
+    icon: TeamOutlined,
+  },
+  {
+    key: "department",
+    name: "Department",
+    description: "Manage Departments",
+    path: "/departments",
+    icon: ApartmentOutlined,
+  },
+  {
+    key: "rolesPermissions",
+    name: "Roles & Permissions",
+    description: "Access Control",
+    path: "/roles",
+    icon: SafetyOutlined,
+  },
+  {
+    key: "taskManagement",
+    name: "Task Management",
+    description: "Tasks & Projects",
+    path: "/tasks",
+    icon: ProjectOutlined,
+  },
+  {
+    key: "attendance",
+    name: "Attendance",
+    description: "Time Tracking",
+    path: "/attendance",
+    icon: FieldTimeOutlined,
+  },
+  {
+    key: "payroll",
+    name: "Payroll",
+    description: "Salary Management",
+    path: "/payroll",
+    icon: DollarOutlined,
+  },
+  {
+    key: "aiWarehouse",
+    name: "AI Warehouse",
+    description: "Inventory & AI",
+    path: "/warehouse",
+    icon: DatabaseOutlined,
+  },
+  {
+    key: "reports",
+    name: "Reports",
+    description: "Analytics & Reports",
+    path: "/reports",
+    icon: BarChartOutlined,
+  },
+  {
+    key: "settings",
+    name: "Settings",
+    description: "System Settings",
+    path: "/settings",
+    icon: SettingOutlined,
+  },
+];

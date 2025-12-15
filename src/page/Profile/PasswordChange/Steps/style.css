@@ -1,0 +1,11 @@
+.step-container {
+  padding: 2rem 2rem 4rem;
+  height: 50vh;
+  justify-content: center;
+  display: flex;
+}
+
+.input {
+  max-width: 400px;
+
+}
