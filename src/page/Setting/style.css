@@ -1,0 +1,112 @@
+.setting-page {
+    padding: 24px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.setting-header {
+    margin-bottom: 32px;
+}
+
+.setting-title {
+    font-size: 24px;
+    font-weight: 600;
+    color: #1e293b;
+    margin-bottom: 8px;
+}
+
+.setting-subtitle {
+    color: #64748b;
+    font-size: 14px;
+}
+
+.setting-tabs .ant-tabs-nav {
+    margin-bottom: 24px;
+}
+
+.tab-content {
+    background: white;
+    padding: 32px;
+    border-radius: 16px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+}
+
+/* Upload Section */
+.logo-upload-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+    padding: 24px;
+    border: 1px dashed #e2e8f0;
+    border-radius: 12px;
+    background: #f8fafc;
+}
+
+.current-logo {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    background: white;
+    border: 4px solid white;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.logo-placeholder {
+    font-weight: 600;
+    color: #cbd5e1;
+    font-size: 18px;
+}
+
+.upload-hint {
+    font-size: 12px;
+    color: #94a3b8;
+    margin-top: 8px;
+}
+
+/* Config Config */
+.config-card .ant-card-head {
+    padding: 0;
+    border-bottom: none;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.config-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 0;
+}
+
+.config-info h4 {
+    margin: 0 0 4px 0;
+    font-size: 15px;
+    color: #334155;
+}
+
+.config-info p {
+    margin: 0;
+    color: #94a3b8;
+    font-size: 13px;
+}
+
+.color-config-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 16px;
+    background: #f8fafc;
+    border-radius: 8px;
+    border: 1px solid #e2e8f0;
+}
+
+.color-config-item span {
+    font-size: 14px;
+    color: #334155;
+    font-weight: 500;
+}

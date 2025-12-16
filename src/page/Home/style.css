@@ -1,0 +1,186 @@
+/* src/page/Home/style.css */
+.home-container {
+    padding: 24px;
+    max-width: 100%;
+    height: 100%;
+    overflow-y: auto;
+    background: transparent;
+}
+
+/* Remove old banner styles as we use HeroHeader now */
+
+.section-header {
+    text-align: center;
+    margin: 40px 0 20px;
+}
+
+.section-header h3 {
+    font-size: 24px;
+    font-weight: 700;
+    color: #1e293b;
+    margin-bottom: 8px;
+    background: linear-gradient(to right, #6366f1, #a855f7, #ec4899);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    display: inline-block;
+}
+
+.section-header p {
+    font-size: 15px;
+    color: #64748b;
+}
+
+/* Modules Grid */
+.home-modules {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding-bottom: 40px;
+}
+
+.module-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 24px;
+}
+
+/* Module Card */
+.module-card {
+    background: white;
+    border-radius: 24px;
+    padding: 30px 24px;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 100%;
+    position: relative;
+    overflow: hidden;
+    backdrop-filter: blur(10px);
+}
+
+.module-card:hover {
+    transform: translateY(-10px) scale(1.02);
+    box-shadow: 0 20px 40px -10px rgba(0, 0, 0, 0.12);
+    border-color: rgba(255, 255, 255, 0.8);
+}
+
+.card-shine {
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 50%;
+    height: 100%;
+    background: linear-gradient(to right, rgba(255, 255, 255, 0) 0%, rgba(255, 255, 255, 0.3) 50%, rgba(255, 255, 255, 0) 100%);
+    transform: skewX(-25deg);
+    transition: none;
+    pointer-events: none;
+}
+
+.module-card:hover .card-shine {
+    animation: shine 0.75s;
+}
+
+@keyframes shine {
+    100% {
+        left: 125%;
+    }
+}
+
+/* Icon Styles */
+.module-icon-wrapper {
+    width: 70px;
+    height: 70px;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 32px;
+    color: #fff;  
+    margin-bottom: 20px;
+    transition: transform 0.4s ease;
+    box-shadow: 0 10px 20px -5px rgba(0, 0, 0, 0.1);
+}
+
+.module-card:hover .module-icon-wrapper {
+    transform: scale(1.15) rotate(5deg);
+}
+
+.module-title {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: #1e293b;
+    margin-bottom: 8px;
+}
+
+.module-desc {
+    font-size: 0.9rem;
+    color: #64748b;
+    line-height: 1.5;
+}
+
+/* Color Variants */
+.color-blue .module-icon-wrapper {
+    background: linear-gradient(135deg, #e0f2fe 0%, #3b82f6 100%);
+    color: white;
+}
+
+.color-indigo .module-icon-wrapper {
+    background: linear-gradient(135deg, #e0e7ff 0%, #6366f1 100%);
+    color: white;
+}
+
+.color-purple .module-icon-wrapper {
+    background: linear-gradient(135deg, #f3e8ff 0%, #a855f7 100%);
+    color: white;
+}
+
+.color-pink .module-icon-wrapper {
+    background: linear-gradient(135deg, #fce7f3 0%, #ec4899 100%);
+    color: white;
+}
+
+.color-orange .module-icon-wrapper {
+    background: linear-gradient(135deg, #ffedd5 0%, #f97316 100%);
+    color: white;
+}
+
+.color-teal .module-icon-wrapper {
+    background: linear-gradient(135deg, #ccfbf1 0%, #14b8a6 100%);
+    color: white;
+}
+
+.color-green .module-icon-wrapper {
+    background: linear-gradient(135deg, #dcfce7 0%, #22c55e 100%);
+    color: white;
+}
+
+.color-red .module-icon-wrapper {
+    background: linear-gradient(135deg, #fee2e2 0%, #ef4444 100%);
+    color: white;
+}
+
+@media (max-width: 768px) {
+    .home-container {
+        padding: 16px;
+    }
+
+    .module-grid {
+        grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+        gap: 16px;
+    }
+
+    .module-card {
+        padding: 20px 16px;
+    }
+
+    .module-icon-wrapper {
+        width: 56px;
+        height: 56px;
+        font-size: 24px;
+    }
+}

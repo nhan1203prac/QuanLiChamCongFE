@@ -1,0 +1,26 @@
+.custom-btn {
+    height: 54px !important;
+    font-size: 18px !important;
+    font-weight: 500;
+    border-radius: 12px !important;
+    display: flex !important;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    background-color: #2666f6 !important;
+    /* màu xanh giống mẫu */
+    border: none !important;
+}
+
+.custom-btn:hover {
+    background-color: #1f56d6 !important;
+}
+
+.btn-text {
+    color: white;
+}
+
+.btn-icon {
+    font-size: 20px;
+    color: white;
+}

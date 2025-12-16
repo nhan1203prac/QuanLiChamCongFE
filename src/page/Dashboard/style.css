@@ -1,0 +1,183 @@
+.dashboard-page {
+    padding: 24px;
+    background: #f5f5f5;
+    min-height: 100vh;
+}
+
+/* Page Header - matching other pages */
+.page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 24px;
+}
+
+.page-title {
+    font-size: 24px;
+    font-weight: 600;
+    color: #1f2937;
+    margin: 0 0 4px 0;
+}
+
+.page-description {
+    font-size: 14px;
+    color: #6b7280;
+    margin: 0;
+}
+
+/* Statistics Cards - Simple Style */
+.stat-card-simple {
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+}
+
+.stat-card-simple:hover {
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+    transition: box-shadow 0.2s;
+}
+
+.stat-card-simple .ant-statistic-title {
+    font-size: 14px;
+    color: #6b7280;
+    margin-bottom: 8px;
+}
+
+.stat-card-simple .ant-statistic-content {
+    font-size: 24px;
+    font-weight: 600;
+}
+
+/* Content Cards - matching other pages */
+.content-card {
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+}
+
+.content-card .ant-card-head {
+    border-bottom: 1px solid #f0f0f0;
+    padding: 16px 24px;
+}
+
+.content-card .ant-card-head-title {
+    font-size: 16px;
+    font-weight: 600;
+    color: #1f2937;
+}
+
+.content-card .ant-card-body {
+    padding: 24px;
+}
+
+/* Form Styling */
+.dashboard-page .ant-form-item-label>label {
+    font-weight: 500;
+    color: #374151;
+    font-size: 14px;
+}
+
+.dashboard-page .ant-input,
+.dashboard-page .ant-select-selector,
+.dashboard-page .ant-picker {
+    border-radius: 6px;
+}
+
+.dashboard-page .ant-btn-primary {
+    background-color: #1890ff;
+    border-color: #1890ff;
+    border-radius: 6px;
+    height: 40px;
+    font-weight: 500;
+}
+
+.dashboard-page .ant-btn-primary:hover {
+    background-color: #40a9ff;
+    border-color: #40a9ff;
+}
+
+/* Activity Feed */
+.activity-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 12px;
+}
+
+.activity-content {
+    flex: 1;
+    font-size: 14px;
+    color: #374151;
+}
+
+.activity-content strong {
+    color: #1f2937;
+    font-weight: 600;
+}
+
+.activity-task {
+    color: #6b7280;
+    font-style: italic;
+    margin-top: 4px;
+    font-size: 13px;
+}
+
+.activity-time {
+    font-size: 12px;
+    color: #9ca3af;
+    white-space: nowrap;
+}
+
+/* Progress Section */
+.progress-item {
+    padding: 0;
+}
+
+.progress-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+}
+
+.progress-header span {
+    font-size: 14px;
+    color: #6b7280;
+}
+
+.progress-header strong {
+    font-size: 16px;
+    color: #1f2937;
+}
+
+/* Timeline Styling */
+.dashboard-page .ant-timeline-item-content {
+    margin-left: 24px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .dashboard-page {
+        padding: 16px;
+    }
+
+    .page-title {
+        font-size: 20px;
+    }
+
+    .page-description {
+        font-size: 13px;
+    }
+
+    .stat-card-simple .ant-statistic-content {
+        font-size: 20px;
+    }
+
+    .content-card .ant-card-head {
+        padding: 12px 16px;
+    }
+
+    .content-card .ant-card-body {
+        padding: 16px;
+    }
+}

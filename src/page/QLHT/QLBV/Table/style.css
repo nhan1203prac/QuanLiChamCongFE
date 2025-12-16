@@ -1,0 +1,203 @@
+.head-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+
+.filter-box {
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    padding: 16px 20px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.filter-box>div:first-child {
+    flex: 1;
+    min-width: 300px;
+    font-size: 12px;
+}
+
+.filter-box .flex {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    font-size: 12px;
+}
+
+.status-badge {
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.status-badge.đã-xuất-bản {
+    background-color: #d1fae5;
+    color: #065f46;
+}
+
+.status-badge.chờ-duyệt {
+    background-color: #fef3c7;
+    color: #92400e;
+}
+
+.status-badge.nháp {
+    background-color: #dbeafe;
+    color: #0c4a6e;
+}
+
+.action-icon {
+    cursor: pointer;
+    font-size: 16px;
+    color: #6b7280;
+    transition: color 0.2s;
+}
+
+.action-icon:hover {
+    color: #1f2937;
+}
+
+.dept {
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 12px;
+}
+
+.dept.thiết-kế-sản-phẩm {
+    background-color: #f3e8ff;
+    color: #6b21a8;
+}
+
+.dept.nhân-sự {
+    background-color: #fce7f3;
+    color: #831843;
+}
+
+.dept.hỗ-trợ-kỹ-thuật {
+    background-color: #e0e7ff;
+    color: #3730a3;
+}
+
+:global(.ant-table-thead > tr > th) {
+    background-color: #f3f4f6 !important;
+    color: #1f2937 !important;
+    font-weight: 700 !important;
+}
+
+:global(.ant-table-thead > tr > th::before) {
+    display: none !important;
+}
+
+:global(.ant-pagination-item-active) {
+    background-color: #3b82f6 !important;
+    border-color: #3b82f6 !important;
+}
+
+:global(.ant-pagination-item-active a) {
+    color: #ffffff !important;
+}
+
+:global(.ant-pagination-item:hover) {
+    border-color: #3b82f6 !important;
+}
+
+:global(.ant-pagination-item:hover a) {
+    color: #3b82f6 !important;
+}
+
+:global(.ant-pagination-prev:hover, .ant-pagination-next:hover) {
+    color: #3b82f6 !important;
+}
+
+:global(.ant-btn-primary) {
+    background-color: #3b82f6 !important;
+    border-color: #3b82f6 !important;
+}
+
+:global(.ant-btn-primary:hover) {
+    background-color: #2563eb !important;
+    border-color: #2563eb !important;
+}
+
+:global(.ant-select-selector) {
+    font-weight: 600 !important;
+}
+
+:global(.ant-select-selection-item) {
+    font-weight: 600 !important;
+}
+
+:global(.ant-input::placeholder) {
+    font-weight: 600 !important;
+}
+
+.pagination-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 20px;
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    margin-top: 16px;
+}
+
+.pagination-info {
+    color: #6b7280;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.pagination-buttons {
+    display: flex;
+    gap: 12px;
+}
+
+.btn-prev,
+.btn-next {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 16px;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.btn-prev {
+    background-color: #f3f4f6;
+    color: #374151;
+}
+
+.btn-prev:hover:not(:disabled) {
+    background-color: #e5e7eb;
+    color: #1f2937;
+}
+
+.btn-prev:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.btn-next {
+    background-color: #3b82f6;
+    color: #ffffff;
+}
+
+.btn-next:hover:not(:disabled) {
+    background-color: #2563eb;
+}
+
+.btn-next:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
